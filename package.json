@@ -33,6 +33,6 @@
     "playwright": "^1.65.2",
     "satori": "^0.64.3",
     "typescript": "~6.0.3",
-    "unpdf": "^2.2.3"
+    "unpdf": "^3.0.0"
   }
 }
